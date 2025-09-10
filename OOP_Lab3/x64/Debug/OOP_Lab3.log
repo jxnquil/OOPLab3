@@ -1,0 +1,77 @@
+﻿  functions.cpp
+  OOP_Lab3.cpp
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\Users\User.h(8,7): error C2011: User: переопределение типа "class"
+  (компиляция исходного файла "OOP_Lab3.cpp")
+      D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\Users\User.h(8,7):
+       см. объявление "User"
+  
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(28,52): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "OOP_Lab3.cpp")
+  
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\users\Listener.h(10,25): error C2504: User: не определен базовый класс
+  (компиляция исходного файла "OOP_Lab3.cpp")
+  
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\users\Listener.h(25,58): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "OOP_Lab3.cpp")
+  
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\OOP_Lab3.cpp(87,10): error C2079: "firstUser" использует не имеющую определения структуру class "User"
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\OOP_Lab3.cpp(87,19): error C2440: инициализация: невозможно преобразовать "initializer list" в "int"
+      D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\OOP_Lab3.cpp(87,19):
+      Инициализатор содержит слишком много элементов
+  
+  classes.cpp
+  Label.cpp
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\src\entities\Label.cpp(42,33): error C2036: _Ty *: неизвестный размер
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\src\entities\Label.cpp(42,33): error C2036:         with
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\src\entities\Label.cpp(42,33): error C2036:         [
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\src\entities\Label.cpp(42,33): error C2036:             _Ty=Musician
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\src\entities\Label.cpp(42,33): error C2036:         ]
+  Playlist.cpp
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(28,52): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "src/entities/Playlist.cpp")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1873,56): error C2036: Track *const : неизвестный размер
+  (компиляция исходного файла "src/entities/Playlist.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1873,56):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(16,19):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "std::vector<Track,std::allocator<Track>>"
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1871,39):
+          во время компиляции функции-члена класс шаблон "unsigned __int64 std::vector<Track,std::allocator<Track>>::size(void) noexcept const"
+              D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(28,34):
+              см. первую ссылку на std::vector<Track,std::allocator<Track>>::size "Playlist::getTracksCount"
+  
+  Admin.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(2050,68): error C2036: Playlist *: неизвестный размер
+  (компиляция исходного файла "src/Users/Admin.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(2050,68):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\Users\Admin.h(13,22):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "std::vector<Playlist,std::allocator<Playlist>>"
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(2038,23):
+          во время компиляции функции-члена класс шаблон "void std::vector<Playlist,std::allocator<Playlist>>::_Tidy(void) noexcept"
+              C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(761,14):
+              см. первую ссылку на std::vector<Playlist,std::allocator<Playlist>>::_Tidy "std::vector<Playlist,std::allocator<Playlist>>::~vector"
+              D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\src\Users\Admin.cpp(4,1):
+              см. первую ссылку на std::vector<Playlist,std::allocator<Playlist>>::~vector "Admin::Admin"
+  
+  Listener.cpp
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(28,52): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "src/Users/Listener.cpp")
+  
+D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\Users\Listener.h(25,58): warning C4267: return: преобразование из "size_t" в "int"; возможна потеря данных
+  (компиляция исходного файла "src/Users/Listener.cpp")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1873,56): error C2036: Track *const : неизвестный размер
+  (компиляция исходного файла "src/Users/Listener.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1873,56):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(16,19):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "std::vector<Track,std::allocator<Track>>"
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\vector(1871,39):
+          во время компиляции функции-члена класс шаблон "unsigned __int64 std::vector<Track,std::allocator<Track>>::size(void) noexcept const"
+              D:\Учёба\Лабораторные работы\ООП\OOP_Lab3\include\entities\Playlist.h(28,34):
+              см. первую ссылку на std::vector<Track,std::allocator<Track>>::size "Playlist::getTracksCount"
+  
+  User.cpp
+  Создание кода...
